@@ -1,16 +1,55 @@
-# React + Vite
+# Aditya Raj Singh — Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My personal portfolio site: a single-page React app showing my projects, certificates and resume, with a way to contact me.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-7-CA4245?logo=reactrouter&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Pages
 
-## React Compiler
+| Route | What's there |
+|---|---|
+| `/` | Intro and highlights |
+| `/about` | Background, education (B.Tech CSE, Lovely Professional University) and skills |
+| `/projects` | Project cards: Book Nest, Video Streaming Backend, AI Code Explainer, AI Math Solver and more |
+| `/certificates` | Certifications, linked to Credly |
+| `/contact` | Email, LinkedIn and GitHub |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The resume opens in a modal from anywhere on the site, and a copy is served from `public/Aditya_Raj_Singh_CV.html`.
 
-## Expanding the ESLint configuration
+## Tech
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 19** with **React Router 7**: a shared layout (navbar + footer) with nested routes
+- **Vite 8** for the dev server and build
+- **tsParticles** for the animated background
+- **lucide-react** for icons
+- Plain CSS, one stylesheet per page and component
+
+## Run locally
+
+```bash
+npm install
+npm run dev      # http://localhost:5173
+```
+
+```bash
+npm run build    # production build in dist/
+npm run preview  # serve the build locally
+npm run lint
+```
+
+## Project structure
+
+```
+src/
+├── components/   # Layout, Navbar, Footer, ResumeModal, ParticleBackground
+├── pages/        # Home, About, Projects, Certificates, Contact
+├── styles/       # Shared styles
+├── App.jsx       # Routes
+└── main.jsx      # Entry point
+```
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/adi-singh001) · [GitHub](https://github.com/AdityaRajSingh08)
